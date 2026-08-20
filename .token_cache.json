@@ -1,0 +1,8 @@
+{
+  "access_token": "BQA8kDKUpVZc_f74ABzDnd2fIUlJN9sgqVbo1ip7SJS3FF1yF6VsxWwv7p234Y4dV6MwuF9jH8crdE6CvTbXfyxedEoYzxhBUnXmMNPeNwp27wTVg4wTPvsKUkAJHX0dGLhhzob7jbz1jrxLytyYFFVLR_f7-KlHHUcQUNW0AmKq_UKYOeZjw-_iESg_ZZoy1-zM7U0kxnmtSFCeSEI3Zw6rsAtHqD1_nW8C77umgF7e-53zeE9TYOa2saX0TOZXVmxJb6kkJxBOSg",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "refresh_token": "AQC3wIHj2PqluIjuhyXGOYSuUH4dBirie-Issz1V5GodLOInzAKZZyM3kWKc3Gphy8pcJEOwoHhvZI68CdyZXPd2Wwg1gZh7f9dkOPCI1jSIz7y7WIidVHKUd1vjtvAs2OA",
+  "scope": "user-read-recently-played user-top-read user-read-private",
+  "obtained_at": 1787192877.8030255
+}

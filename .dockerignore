@@ -1,0 +1,6 @@
+.env
+.venv
+__pycache__
+*.pyc
+.git
+data/raw/my_spotify_data.zip

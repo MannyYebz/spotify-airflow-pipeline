@@ -1,0 +1,10 @@
+services:
+  spotify-pipeline:
+    build: .
+    container_name: spotify-pipeline
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    stdin_open: true
+    tty: true
